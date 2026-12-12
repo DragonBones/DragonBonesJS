@@ -23,8 +23,22 @@
   "bin": {
     "dbr": "./builds/cli.js"
   },
+  "scripts": {
+    "build:core": "npm --prefix DragonBones run build",
+    "build:pixi8": "npm --prefix Pixi/8.x run build",
+    "build:pixi5": "npm --prefix Pixi/5.x run build",
+    "build:pixi4": "npm --prefix Pixi/4.x run build",
+    "build:cocos": "npm --prefix Cocos/1.x run build",
+    "build:egret": "npm --prefix Egret/4.x run build",
+    "build:phaser": "npm --prefix Phaser/3.x run build",
+    "build:phaser2": "npm --prefix Phaser/2.x run build",
+    "build:hilo": "npm --prefix Hilo/1.x run build",
+    "build:three": "npm --prefix ThreeJS/Current run build",
+    "build:all": "npm run build:core && npm run build:pixi8 && npm run build:pixi5 && npm run build:cocos && npm run build:three",
+    "typecheck": "npx tsc -p DragonBones --noEmit && npx tsc -p Pixi/8.x --noEmit && npx tsc -p Pixi/5.x --noEmit && npx tsc -p Cocos/1.x --noEmit && npx tsc -p ThreeJS/Current --noEmit"
+  },
   "dependencies": {
-    "typescript": "^2.4.2",
+    "typescript": "^5.8.3",
     "uglify-js": "^3.0.26",
     "lodash": "^4.17.4",
     "async": "^2.6.0",
