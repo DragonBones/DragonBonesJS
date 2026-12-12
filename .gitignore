@@ -20,3 +20,13 @@ lib-cov
 *.gz
 Pixi/Demos/*/resource/*/
 Pixi/Demos/*/resource/*.png
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# TypeScript / tooling caches
+*.tsbuildinfo
+coverage/
+.npm/

@@ -1,26 +1,17 @@
 {
-	"compilerOptions": {
-		"sourceMap": true,
-		"declaration": true,
-        "stripInternal": true,
-		"alwaysStrict": true,
-		"noImplicitAny": true,
-		"noImplicitThis": true,
-		"noUnusedLocals": true,
-		"noUnusedParameters": true,
-		"strictNullChecks": true,
-		"experimentalDecorators": true,
-		"allowSyntheticDefaultImports": true,
-		"target": "es6",
-		"module": "system",
-		"outFile": "out/dragonBones.js",
-		"lib": [
-			"es5",
-			"es6",
-			"dom",
-			"es2015.promise"
-		]
-	},
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "target": "es6",
+    "module": "system",
+    "lib": [
+      "es5",
+      "es6",
+      "dom",
+      "es2015.promise"
+    ],
+    "outFile": "out/dragonBones.js",
+    "sourceMap": true
+  },
 	"exclude": [
 		"node_modules",
 		"out"

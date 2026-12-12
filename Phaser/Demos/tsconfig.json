@@ -1,19 +1,13 @@
 {
-	"compilerOptions": {
-		"watch": false,
-		"sourceMap": false,
-		"declaration": false,
-		"alwaysStrict": true,
-		"noImplicitThis": true,
-		"noUnusedLocals": true,
-		"noUnusedParameters": false,
-		"strictNullChecks": false,
-		"experimentalDecorators": true,
-		"allowSyntheticDefaultImports": true,
-		"target": "es5",
-		"module": "commonjs",
-		"outDir": "./out"
-	},
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "outDir": "./out",
+    "declaration": false,
+    "noUnusedParameters": false,
+    "strictNullChecks": false,
+    "noImplicitAny": false
+  },
 	"exclude": [
 		"node_modules",
 		"out"
